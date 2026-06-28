@@ -2,6 +2,8 @@
 
 一款以东方妖劫为题材、可直接在浏览器运行的单人卡牌 Roguelike。项目由我独立完成产品设定、战斗系统、关卡内容、视觉整合与迭代验证，并使用 AI 辅助完成从想法到可玩 Demo 的落地。
 
+[在线试玩](https://daan-star.github.io/xinyuan-jie/) · [GitHub 仓库](https://github.com/daan-star/xinyuan-jie)
+
 ![心猿劫战斗画面](docs/screenshots/battle.png)
 
 ## 项目亮点
@@ -96,4 +98,3 @@ HTML5、CSS3、原生 JavaScript、Web Audio / HTML Audio、localStorage、GitHu
 ## 版权与致谢
 
 源代码采用 MIT License。项目美术与音频素材除特别注明外不随 MIT 授权；未经许可请勿二次商用。部分图标来自 game-icons.net，作者 Lorc / Delapouite，按 CC BY 3.0 使用。详见 [第三方声明](THIRD_PARTY_NOTICES.md)。
-
