@@ -1,0 +1,20 @@
+# Local browser verification and temporary previews
+.chrome-verify-*/
+cdp-test.png
+/*-preview.png
+
+# Local project instructions and OS metadata
+AGENTS.md
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Source/backup assets that are not used by the running game
+assets/**/backup_*/
+assets/**/raw_chromakey/
+assets/**/*preview*.png
+
+# Tooling
+node_modules/
+npm-debug.log*
+

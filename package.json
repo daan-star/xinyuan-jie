@@ -1,0 +1,12 @@
+{
+  "name": "xinyuan-jie",
+  "version": "1.0.0",
+  "private": true,
+  "description": "东方妖劫题材的浏览器卡牌 Roguelike",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/verify.mjs"
+  },
+  "license": "MIT"
+}
+
